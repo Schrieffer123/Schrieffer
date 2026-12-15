@@ -2,7 +2,7 @@
 My GitHub Profile
 # Hi there, I'm Schrieffer 👋
 
-来自从重庆科技大学
+重庆科技大学
 ## 🙋 About Me
 - 🎓 A student from CQUST
 - 🌱 正在学习 Python和人工智能
